@@ -130,8 +130,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0213,
+              "y": 0.1291,
               "uniqueID": 1743803542882,
               "name": "height",
               "type": "number",
@@ -139,8 +139,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0213,
+              "y": 0.2066,
               "uniqueID": 1743803556818,
               "name": "depth",
               "type": "number",
@@ -320,8 +320,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0,
-          "y": 0.2,
+          "x": 0.0213,
+          "y": 0.1291,
           "uniqueID": 1743803915935,
           "name": "side thickness",
           "type": "number",
@@ -382,19 +382,27 @@
           "uniqueID": 1743804008738,
           "ioValues": [
             {
+              "name": "makeDisjoint",
+              "ioValue": true
+            },
+            {
               "name": "Shape 1",
-              "ioValue": null
+              "ioValue": "__GEOMETRY_INPUT__"
             },
             {
               "name": "Shape 2",
-              "ioValue": null
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape3",
+              "ioValue": "__GEOMETRY_INPUT__"
             }
           ]
         },
         {
           "atomType": "Input",
-          "x": 0,
-          "y": 0.2,
+          "x": 0.0213,
+          "y": 0.2066,
           "uniqueID": 1743804027393,
           "name": "height",
           "type": "number",
@@ -440,8 +448,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0,
-          "y": 0.3,
+          "x": 0.0213,
+          "y": 0.284,
           "uniqueID": 1743804114645,
           "name": "underwidth",
           "type": "number",
@@ -481,8 +489,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0,
-          "y": 0.4,
+          "x": 0.0213,
+          "y": 0.3615,
           "uniqueID": 1743804223957,
           "name": "depth",
           "type": "number",
@@ -490,6 +498,11 @@
         }
       ],
       "allConnectors": [
+        {
+          "ap2Name": "geometry",
+          "ap1ID": 1743803526053,
+          "ap2ID": 1743803911136
+        },
         {
           "ap2Name": "geometry",
           "ap1ID": 1743803911136,
@@ -574,11 +587,6 @@
           "ap2Name": "depth",
           "ap1ID": 1743804223957,
           "ap2ID": 1743803526053
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": 1743803526053,
-          "ap2ID": 1743803911136
         }
       ],
       "fileTypeVersion": 1
@@ -655,8 +663,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0,
-          "y": 0.2,
+          "x": 0.0213,
+          "y": 0.1291,
           "uniqueID": 1743970012818,
           "name": "bench width",
           "type": "number",
@@ -664,8 +672,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0,
-          "y": 0.2,
+          "x": 0.0213,
+          "y": 0.2066,
           "uniqueID": 1743970025152,
           "name": "bench depth",
           "type": "number",
@@ -673,8 +681,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0,
-          "y": 0.3,
+          "x": 0.0213,
+          "y": 0.284,
           "uniqueID": 1743970098022,
           "name": "bench thick",
           "type": "number",
@@ -730,8 +738,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0,
-          "y": 0.4,
+          "x": 0.0213,
+          "y": 0.3615,
           "uniqueID": 1743970241667,
           "name": "bench height",
           "type": "number",
@@ -784,8 +792,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0,
-      "y": 0.2,
+      "x": 0.0213,
+      "y": 0.1291,
       "uniqueID": 1743970044680,
       "name": "bench width",
       "type": "number",
@@ -793,8 +801,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0,
-      "y": 0.2,
+      "x": 0.0213,
+      "y": 0.2066,
       "uniqueID": 1743970051360,
       "name": "bench depth",
       "type": "number",
@@ -802,8 +810,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0,
-      "y": 0.3,
+      "x": 0.0213,
+      "y": 0.284,
       "uniqueID": 1743970148294,
       "name": "ply thick",
       "type": "number",
@@ -816,20 +824,28 @@
       "uniqueID": 1743970184352,
       "ioValues": [
         {
+          "name": "makeDisjoint",
+          "ioValue": true
+        },
+        {
           "name": "Shape 5",
-          "ioValue": null
+          "ioValue": "__GEOMETRY_INPUT__"
         },
         {
           "name": "Shape 7",
-          "ioValue": null
+          "ioValue": "__GEOMETRY_INPUT__"
         },
         {
           "name": "Shape 8",
-          "ioValue": null
+          "ioValue": "__GEOMETRY_INPUT__"
         },
         {
           "name": "Shape 10",
-          "ioValue": null
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape11",
+          "ioValue": "__GEOMETRY_INPUT__"
         }
       ]
     },
@@ -869,24 +885,24 @@
         },
         {
           "atomType": "Input",
-          "x": 0,
-          "y": 0.2,
+          "x": 0.0213,
+          "y": 0.1291,
           "uniqueID": 1743970295865,
           "name": "ply thick",
           "options": []
         },
         {
           "atomType": "Input",
-          "x": 0,
-          "y": 0.2,
+          "x": 0.0213,
+          "y": 0.2066,
           "uniqueID": 1743970295892,
           "name": "bench width",
           "options": []
         },
         {
           "atomType": "Input",
-          "x": 0,
-          "y": 0.3,
+          "x": 0.0213,
+          "y": 0.284,
           "uniqueID": 1743970296225,
           "name": "bench depth",
           "options": []
@@ -975,8 +991,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0213,
+              "y": 0.1291,
               "uniqueID": 1743977528821,
               "name": "Number",
               "type": "number",
@@ -984,8 +1000,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0213,
+              "y": 0.2066,
               "uniqueID": 1743977528928,
               "name": "Geometry",
               "type": "number",
@@ -1019,11 +1035,11 @@
                 },
                 {
                   "name": "Number",
-                  "ioValue": "__GEOMETRY_INPUT__"
+                  "ioValue": 6
                 },
                 {
                   "name": "Dist",
-                  "ioValue": "__GEOMETRY_INPUT__"
+                  "ioValue": 2
                 }
               ],
               "interpreterVersion": 0,
@@ -1031,8 +1047,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.3,
+              "x": 0.0213,
+              "y": 0.284,
               "uniqueID": 1743977529348,
               "name": "Dist",
               "type": "number",
@@ -1248,6 +1264,11 @@
           "ap2ID": 1743978829816
         },
         {
+          "ap2Name": "geometry",
+          "ap1ID": 1743977529023,
+          "ap2ID": 1743977725394
+        },
+        {
           "ap2Name": "Number",
           "ap1ID": 1743977593914,
           "ap2ID": 1743977529023
@@ -1276,11 +1297,6 @@
           "ap2Name": "Geometry",
           "ap1ID": 1743978829816,
           "ap2ID": 1743977529023
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": 1743977529023,
-          "ap2ID": 1743977725394
         }
       ],
       "fileTypeVersion": 1
@@ -1363,52 +1379,14 @@
         {
           "name": "Orientations",
           "ioValue": 12
+        },
+        {
+          "name": "Search Time (minutes)",
+          "ioValue": 2
         }
       ],
-      "placements": [
-        [
-          {
-            "id": 4,
-            "rotate": 300,
-            "translate": {
-              "x": -27.577224731445312,
-              "y": 50.32659912109375
-            }
-          },
-          {
-            "id": 0,
-            "rotate": 60,
-            "translate": {
-              "x": 13.335814476013184,
-              "y": 11.204288482666016
-            }
-          },
-          {
-            "id": 3,
-            "rotate": 180,
-            "translate": {
-              "x": 90.29000091552734,
-              "y": 40.31999969482422
-            }
-          },
-          {
-            "id": 1,
-            "rotate": 210,
-            "translate": {
-              "x": 41.96757125854492,
-              "y": 50.89741516113281
-            }
-          },
-          {
-            "id": 2,
-            "rotate": 120,
-            "translate": {
-              "x": 109.1274185180664,
-              "y": -1.8633995056152344
-            }
-          }
-        ]
-      ]
+      "placements": [],
+      "placementsVersion": 2
     },
     {
       "atomType": "Molecule",
@@ -1438,16 +1416,16 @@
       "allAtoms": [
         {
           "atomType": "Input",
-          "x": 0,
-          "y": 0.2,
+          "x": 0.0213,
+          "y": 0.1291,
           "uniqueID": 1743979215355,
           "name": "bench depth",
           "options": []
         },
         {
           "atomType": "Input",
-          "x": 0,
-          "y": 0.2,
+          "x": 0.0213,
+          "y": 0.2066,
           "uniqueID": 1743979215529,
           "name": "ply thick",
           "options": []
@@ -1466,8 +1444,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0,
-          "y": 0.3,
+          "x": 0.0213,
+          "y": 0.284,
           "uniqueID": 1743979216215,
           "name": "bench width",
           "options": []
@@ -1597,12 +1575,20 @@
           "uniqueID": 1744219743809,
           "ioValues": [
             {
+              "name": "makeDisjoint",
+              "ioValue": true
+            },
+            {
               "name": "Shape 2",
-              "ioValue": null
+              "ioValue": "__GEOMETRY_INPUT__"
             },
             {
               "name": "Shape 3",
-              "ioValue": null
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape4",
+              "ioValue": "__GEOMETRY_INPUT__"
             }
           ]
         },
@@ -1660,8 +1646,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0,
-          "y": 0.4,
+          "x": 0.0213,
+          "y": 0.3615,
           "uniqueID": 1744219903870,
           "name": "side height",
           "type": "number",
@@ -1729,8 +1715,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0213,
+              "y": 0.1291,
               "uniqueID": "778ab279-b09f-471f-805c-5fd021421dc8",
               "name": "geometry",
               "type": "number",
@@ -1738,8 +1724,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0213,
+              "y": 0.2066,
               "uniqueID": "7bb1fb88-ff5d-4129-873b-d3960e05cde1",
               "name": "piece thickness",
               "type": "number",
@@ -1788,12 +1774,20 @@
               "uniqueID": "e4d42faa-f22e-4363-bf5c-fbeffd109b49",
               "ioValues": [
                 {
+                  "name": "makeDisjoint",
+                  "ioValue": true
+                },
+                {
                   "name": "Shape 3",
-                  "ioValue": null
+                  "ioValue": "__GEOMETRY_INPUT__"
                 },
                 {
                   "name": "Shape 4",
-                  "ioValue": null
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape5",
+                  "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
             },
@@ -2000,8 +1994,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0,
-      "y": 0.4,
+      "x": 0.0213,
+      "y": 0.3615,
       "uniqueID": 1743979572970,
       "name": "bench height",
       "type": "number",
@@ -2009,8 +2003,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0,
-      "y": 0.5,
+      "x": 0.0213,
+      "y": 0.4389,
       "uniqueID": 1744040624134,
       "name": "underwidth",
       "type": "number",
@@ -2018,8 +2012,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0,
-      "y": 0.6,
+      "x": 0.0213,
+      "y": 0.5164,
       "uniqueID": 1744219867504,
       "name": "side height",
       "type": "number",
@@ -2062,6 +2056,10 @@
         {
           "name": "Speed",
           "ioValue": 1500
+        },
+        {
+          "name": "Spindle RPM",
+          "ioValue": 20000
         },
         {
           "name": "Cut Through",
@@ -2110,6 +2108,16 @@
   ],
   "allConnectors": [
     {
+      "ap2Name": "geometry",
+      "ap1ID": 1743803503930,
+      "ap2ID": 1743978930996
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": 1743969946178,
+      "ap2ID": 1743978937557
+    },
+    {
       "ap2Name": "bench width",
       "ap1ID": 1743970044680,
       "ap2ID": 1743969946178
@@ -2155,6 +2163,11 @@
       "ap2ID": 1743978982409
     },
     {
+      "ap2Name": "Shape 7",
+      "ap1ID": 1743970295363,
+      "ap2ID": 1743970184352
+    },
+    {
       "ap2Name": "Shape 5",
       "ap1ID": 1743978930996,
       "ap2ID": 1743970184352
@@ -2168,6 +2181,11 @@
       "ap2Name": "geometry",
       "ap1ID": 1743978982409,
       "ap2ID": "id-282"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": 1743979216135,
+      "ap2ID": 1744220201946
     },
     {
       "ap2Name": "bench height",
@@ -2203,29 +2221,9 @@
       "ap2Name": "geometry",
       "ap1ID": "id-282",
       "ap2ID": "7f672570-0c26-486c-88c5-40e9f2f99013"
-    },
-    {
-      "ap2Name": "geometry",
-      "ap1ID": 1743969946178,
-      "ap2ID": 1743978937557
-    },
-    {
-      "ap2Name": "geometry",
-      "ap1ID": 1743803503930,
-      "ap2ID": 1743978930996
-    },
-    {
-      "ap2Name": "Shape 7",
-      "ap1ID": 1743970295363,
-      "ap2ID": 1743970184352
-    },
-    {
-      "ap2Name": "geometry",
-      "ap1ID": 1743979216135,
-      "ap2ID": 1744220201946
     }
   ],
-  "unitsKey": "Inches",
+  "unitsKey": "MM",
   "fileTypeVersion": 1,
   "filetypeVersion": 1
 }
